@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>성적 확인 시스템</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎓 성적 확인 시스템</h1>
+      <p>Student Grade Management System</p>
+    </header>
+
+    <div class="card">
+      <h2>학생 정보 입력</h2>
+      <label for="studentId">학번</label>
+      <input id="studentId" placeholder="학번 입력">
+      <label for="studentName">이름</label>
+      <input id="studentName" placeholder="이름 입력">
+      <button id="searchBtn">성적 조회하기</button>
+      <p id="message"></p>
+    </div>
+
+    <div class="card hidden" id="result">
+      <h2>📚 나의 성적</h2>
+      <p>학번: <span id="resultId"></span></p>
+      <p>이름: <span id="resultName"></span></p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>과목명</th>
+            <th>학점</th>
+            <th>성적</th>
+          </tr>
+        </thead>
+        <tbody id="gradeTable"></tbody>
+      </table>
+
+      <div class="summary">
+        <h3>총 취득 학점: <span id="totalCredits"></span></h3>
+        <h3>평균 평점: <span id="gpa"></span> / 4.5</h3>
+      </div>
+      <button id="resetBtn">다시 조회하기</button>
+    </div>
+
+    <footer>© 2026 Student Grade System</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
